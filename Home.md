@@ -1,1 +1,1 @@
-Welcome to the HD44780CharacterLCD.swift wiki!
+## HD44780CharacterLCD.swift Wiki
